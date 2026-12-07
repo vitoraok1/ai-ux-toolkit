@@ -38,7 +38,7 @@ ai-ux-toolkit/
 
 | Item | Type | Status |
 |---|---|---|
-| Accessibility audit (WCAG 2.2 + eMAG) | Skill + guide | 🔜 Planned |
+| Accessibility audit (WCAG 2.2 + eMAG) | Skill + guide | 🔜 Planned → ✅ Available |
 | UX writing review | Skill + guide | 🔜 Planned |
 | Design-to-dev handoff spec | Skill + guide | 🔜 Planned |
 | Getting started with Claude for designers | Guide | 🔜 Planned |
@@ -84,7 +84,7 @@ Este kit preenche essa lacuna com:
 
 | Item | Tipo | Status |
 |---|---|---|
-| Auditoria de acessibilidade (WCAG 2.2 + eMAG) | Skill + guia | 🔜 Planejado |
+| Auditoria de acessibilidade (WCAG 2.2 + eMAG) | Skill + guia | 🔜 Planejado → ✅ Disponível |
 | Revisão de UX writing | Skill + guia | 🔜 Planejado |
 | Spec de handoff design → dev | Skill + guia | 🔜 Planejado |
 | Primeiros passos com Claude para designers | Guia | 🔜 Planejado |
